@@ -50,22 +50,9 @@
 		D23FE11E2E0C1E2F00CED258 /* TravelMateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelMateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-		D22130892E0CC5D30047189F /* Exceptions for "TravelMate" folder in "Copy Bundle Resources" phase from "TravelMate" target */ = {
-			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
-			buildPhase = D22130872E0CC5C60047189F /* Copy Bundle Resources */;
-			membershipExceptions = (
-				"/Localized: GoogleService-Info.plist",
-			);
-		};
-/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D23FE1092E0C1E2D00CED258 /* TravelMate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				D22130892E0CC5D30047189F /* Exceptions for "TravelMate" folder in "Copy Bundle Resources" phase from "TravelMate" target */,
-			);
 			path = TravelMate;
 			sourceTree = "<group>";
 		};
@@ -156,7 +143,6 @@
 				D23FE14B2E0C204F00CED258 /* FirebaseMessaging */,
 				D23FE14D2E0C204F00CED258 /* FirebaseStorage */,
 				D23FE14F2E0C207E00CED258 /* Swinject */,
-				D23FE1512E0C207E00CED258 /* Swinject-Dynamic */,
 			);
 			productName = TravelMate;
 			productReference = D23FE1072E0C1E2D00CED258 /* TravelMate.app */;
@@ -439,7 +425,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = D7R4GPK2F5;
+				DEVELOPMENT_ASSET_PATHS = "TravelMate/GoogleService-Info.plist";
+				DEVELOPMENT_TEAM = H5CP7A8AW3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TravelMate/Info.plist;
@@ -468,7 +455,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = D7R4GPK2F5;
+				DEVELOPMENT_ASSET_PATHS = "TravelMate/GoogleService-Info.plist";
+				DEVELOPMENT_TEAM = H5CP7A8AW3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TravelMate/Info.plist;
@@ -647,11 +635,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = D23FE1452E0C1FE700CED258 /* XCRemoteSwiftPackageReference "Swinject" */;
 			productName = Swinject;
-		};
-		D23FE1512E0C207E00CED258 /* Swinject-Dynamic */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = D23FE1452E0C1FE700CED258 /* XCRemoteSwiftPackageReference "Swinject" */;
-			productName = "Swinject-Dynamic";
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
